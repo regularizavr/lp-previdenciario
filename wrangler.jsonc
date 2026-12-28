@@ -1,0 +1,80 @@
+{
+  "name": "lp-previdenciario",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "routes": [
+    {
+      "pattern": "aposentadoriaemvoltaredonda.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "bpcloasemvoltaredonda.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "revisaodebeneficioemvoltaredonda.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "aposentadoriaporidadeemvoltaredonda.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "aposentadoriaembarramansa.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "bpcloasembarramansa.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "auxilioacidenteembarramansa.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "aposentadoriaemresende.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "bpcloasemresende.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "auxilioacidenteemresende.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "aposentadoriaemjuizdefora.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "bpcloasemjuizdefora.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "auxilioacidenteemjuizdefora.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "aposentadoriaespecialnoriodejaneiro.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "bpcloasnoriodejaneiro.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "beneficioporincapacidadenoriodejaneiro.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "advogadoprevidenciarionoriodejaneiro.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    }
+  ]
+}

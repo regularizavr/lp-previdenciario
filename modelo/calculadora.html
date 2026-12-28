@@ -1,0 +1,50 @@
+
+<section class="calc" id="calculadora"><div class="wrap">
+  <h2>Calculadora de tempo de contribuição</h2>
+  <p class="sub">Simule em segundos quando cada regra de aposentadoria pode ficar disponível para você. O cálculo roda no seu celular: nada é enviado a ninguém, a não ser que você clique para mandar o resultado pelo WhatsApp.</p>
+  <form id="calc-prev">
+    <label>Sexo (regra previdenciária)
+      <select id="cp-sexo" required><option value="" selected disabled>Selecione</option><option value="M">Mulher</option><option value="H">Homem</option></select>
+    </label>
+    <label>Data de nascimento
+      <input id="cp-nasc" type="date" required>
+    </label>
+    <label>Tempo de contribuição até hoje (anos)
+      <input id="cp-anos" type="number" inputmode="numeric" min="0" max="55" placeholder="Ex.: 28" required>
+    </label>
+    <label>...e meses
+      <input id="cp-meses" type="number" inputmode="numeric" min="0" max="11" placeholder="Ex.: 4">
+    </label>
+    <label>Já contribuía antes de 13/11/2019?
+      <select id="cp-antes" required><option value="s" selected>Sim</option><option value="n">Não</option></select>
+    </label>
+    <button type="submit" class="btn">Calcular agora</button>
+  </form>
+  <div class="res" id="cp-res" hidden>
+    <h3>Estimativa para o seu caso</h3>
+    <table><thead><tr><th>Regra</th><th>Quando fica disponível</th></tr></thead><tbody id="cp-tab"></tbody></table>
+    <p class="aviso">Estimativa ilustrativa, supondo que você continue contribuindo todos os meses a partir de hoje. Não considera tempo especial, rural, militar, pedágios de 50% e 100%, períodos fora do CNIS nem o valor do benefício. A regra que chega primeiro nem sempre é a que paga mais. Não constitui promessa de resultado.</p>
+    <a class="btn" id="cp-wa" href="#" rel="noopener">Enviar o resultado e pedir análise pelo WhatsApp</a>
+  </div>
+</div></section>
+<script>
+(()=>{const f=document.getElementById('calc-prev');if(!f)return;const W='__WHATS__',C='__CIDADE__';
+const ms=(a,m)=>a*12+m;const fd=d=>d.toLocaleDateString('pt-BR',{month:'long',year:'numeric'});
+const add=(d,m)=>{const x=new Date(d.getFullYear(),d.getMonth()+m,1);return x};
+f.addEventListener('submit',e=>{e.preventDefault();
+const sx=f.querySelector('#cp-sexo').value,nasc=new Date(f.querySelector('#cp-nasc').value+'T12:00:00'),a=+f.querySelector('#cp-anos').value||0,m=+f.querySelector('#cp-meses').value||0,antes=f.querySelector('#cp-antes').value==='s';
+if(!sx||isNaN(nasc))return;const hoje=new Date();const M=sx==='M';
+const idadeMeses=d=>(d.getFullYear()-nasc.getFullYear())*12+(d.getMonth()-nasc.getMonth())-(d.getDate()<nasc.getDate()?1:0);
+const c0=ms(a,m);const regras=[];
+const achar=ok=>{for(let k=0;k<=600;k++){const d=add(hoje,k);if(ok(d,c0+k))return {k,d}}return null};
+regras.push(['Regra por idade ('+(M?'62 anos':'65 anos')+' + '+(M||antes?'15':'20')+' anos de contribuição)',achar((d,c)=>idadeMeses(d)>=(M?62:65)*12&&c>=(M||antes?15:20)*12)]);
+if(antes){
+regras.push(['Transição por pontos (idade + contribuição; mínimo '+(M?'30':'35')+' anos de contribuição)',achar((d,c)=>{const y=d.getFullYear();const req=Math.min((M?86:96)+(y-2019),M?100:105);return c>=(M?30:35)*12&&(idadeMeses(d)+c)/12>=req})]);
+regras.push(['Transição por idade progressiva (mínimo '+(M?'30':'35')+' anos de contribuição)',achar((d,c)=>{const y=d.getFullYear();const req=Math.min((M?56:61)+0.5*(y-2019),M?62:65);return c>=(M?30:35)*12&&idadeMeses(d)/12>=req})]);
+}
+const tb=document.getElementById('cp-tab');tb.replaceChildren();const linhas=[];
+for(const [n,r] of regras){const tr=document.createElement('tr'),t1=document.createElement('td'),t2=document.createElement('td');t1.textContent=n;t2.textContent=!r?'Mais de 50 anos à frente':r.k===0?'Já disponível':fd(r.d)+(r.k>=12?' (em '+Math.floor(r.k/12)+' ano(s) e '+(r.k%12)+' mês(es))':' (em '+r.k+' mês(es))');tr.append(t1,t2);tb.append(tr);linhas.push(n.split(' (')[0]+': '+t2.textContent)}
+const res=document.getElementById('cp-res');res.hidden=false;res.scrollIntoView({behavior:'smooth',block:'nearest'});
+const txt='Olá, Dr. Ricardo. Fiz a simulação na calculadora ('+C+'): '+(M?'mulher':'homem')+', nascido(a) em '+nasc.toLocaleDateString('pt-BR')+', '+a+' anos e '+m+' meses de contribuição. '+linhas.join('; ')+'. Quero uma análise do meu caso.';
+document.getElementById('cp-wa').href='https://wa.me/'+W+'?text='+encodeURIComponent(txt);});})();
+</script>
