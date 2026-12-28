@@ -169,63 +169,6 @@ SERVICOS = {
     'cta_texto': 'Conte a sua situação pelo WhatsApp e receba orientação sobre o próximo passo.',
     'ld_desc': 'Aposentadoria por idade em {cidade}: carência, vínculos fora do CNIS, tempo rural, aposentadoria híbrida, pedido e recurso no INSS.',
 },
-# ---------------------------------------------------------------- REVISÃO DE BENEFÍCIO
-'revisao': {
-    'prefixo': 'revisaodebeneficio',
-    'titulo': 'Revisão de Aposentadoria e Benefício do INSS em {cidade} | Dr. Ricardo Silva — OAB/MG 87.506',
-    'desc': 'Revisão de aposentadoria e benefício do INSS em {cidade}: períodos fora do CNIS, tempo especial e salários errados. Prazo de 10 anos. Fale pelo WhatsApp.',
-    'keywords': 'revisão de benefício INSS {cidade}, revisão de aposentadoria {cidade}, revisão de aposentadoria, aposentadoria calculada errado, revisão tempo especial, revisão CNIS, prazo revisão INSS 10 anos, advogado previdenciário {cidade}',
-    'h1': 'Revisão de aposentadoria em {cidade}: <span>o seu benefício pode estar sendo pago a menos</span>',
-    'hero': 'O INSS calcula o benefício com os dados do sistema, e o sistema erra: vínculos que sumiram, salários registrados abaixo do real, tempo especial que não foi convertido. Esses erros reduzem o valor todos os meses, e o prazo para corrigir é de 10 anos. Conferir o cálculo é o primeiro passo.',
-    'msg': 'Olá, Dr. Ricardo. Quero saber se a minha aposentadoria pode ser revisada. Moro em {cidade}.',
-    'situacoes': [
-        ('O valor ficou bem abaixo do que você esperava', 'Diferença grande entre a média dos seus salários e o benefício pago costuma indicar erro no cálculo.'),
-        ('Trabalhou em indústria, siderurgia ou hospital', 'Tempo especial não reconhecido na concessão é um dos motivos mais frequentes de revisão.'),
-        ('Teve dois empregos ao mesmo tempo', 'O STJ definiu que os salários de atividades simultâneas devem ser somados no cálculo. Muitos benefícios antigos não fizeram isso.'),
-        ('Ganhou ação trabalhista depois de aposentado', 'Verbas reconhecidas na Justiça do Trabalho podem aumentar os salários de contribuição e o benefício.'),
-        ('Faltou vínculo na concessão', 'Emprego que não estava no CNIS quando o benefício foi calculado pode ser incluído e mudar o valor.'),
-        ('Recebe pensão calculada sobre benefício errado', 'Se a aposentadoria de quem faleceu estava errada, a pensão herdou o erro.'),
-    ],
-    'agitacao_titulo': 'O que acontece se você não pedir a revisão',
-    'agitacao': [
-        ('O prazo de 10 anos se esgota', 'Passados 10 anos do primeiro pagamento, o direito de revisar o ato de concessão se perde, mesmo que o erro seja evidente.'),
-        ('Os atrasados diminuem a cada mês', 'Na revisão, só se recebem as diferenças dos últimos 5 anos. Cada mês parado é um mês de diferença perdido.'),
-        ('A pensão da família herda o erro', 'O valor errado passa para a pensão por morte, se um dia ela for paga aos seus dependentes.'),
-    ],
-    'req_titulo': 'Revisões que continuam possíveis',
-    'req_sub': 'A revisão da vida toda foi derrubada pelo STF em 2024 e não é mais caminho para novos pedidos. As revisões abaixo seguem válidas e dependem do seu histórico.',
-    'req': [
-        ('Tempo especial', ['Exposição a ruído, calor, químicos ou agentes biológicos', 'Conversão do tempo especial em comum até 13/11/2019', 'Prova por PPP e laudos técnicos']),
-        ('Atividades concomitantes', ['Dois ou mais empregos ou contribuições no mesmo período', 'Soma dos salários de contribuição']),
-        ('Inclusão de períodos', ['Vínculos fora do CNIS', 'Tempo rural, militar ou de aluno-aprendiz', 'Salários registrados com valor errado']),
-        ('Prazos', ['10 anos para pedir a revisão', 'Atrasados dos últimos 5 anos', 'Pedido no INSS ou ação na Justiça Federal']),
-    ],
-    'calc': False,
-    'passos': [
-        ('Você envia a carta de concessão e o CNIS', 'Pelo WhatsApp, em foto ou PDF. Mostramos como emitir pelo Meu INSS.'),
-        ('O cálculo do INSS é refeito', 'Cada salário, vínculo e período especial é conferido para achar a diferença.'),
-        ('Você recebe a conclusão', 'Se há revisão possível, qual o fundamento e qual a diferença estimada. Se não há, você também fica sabendo.'),
-        ('Os honorários são combinados em contrato', 'Por escrito, antes de começar, conforme as regras da OAB.'),
-        ('Pedido de revisão e acompanhamento', 'No INSS ou na Justiça Federal, com você informado de cada etapa.'),
-    ],
-    'docs': [
-        ('Do benefício', ['Carta de concessão', 'Memória de cálculo (Meu INSS)', 'Extrato de pagamentos']),
-        ('Do histórico', ['Extrato do CNIS', 'Carteiras de trabalho', 'Contracheques antigos, se tiver']),
-        ('Se houver', ['PPP e laudos de tempo especial', 'Sentença de ação trabalhista', 'Documentos de tempo rural ou militar']),
-    ],
-    'faq': [
-        ('Pedir revisão pode diminuir minha aposentadoria?', 'A revisão discute o ponto que você pede. Ainda assim, antes de qualquer pedido o cálculo completo é refeito para confirmar que a mudança é favorável.'),
-        ('Ainda dá para pedir a revisão da vida toda?', 'Não. O STF derrubou essa tese em 2024. Quem tem processo antigo deve verificar a situação específica, mas novos pedidos não têm fundamento.'),
-        ('Me aposentei há mais de 10 anos. Perdi o direito?', 'Para revisar o cálculo da concessão, em regra, sim. Mas há situações que não se sujeitam a esse prazo, como questões não analisadas pelo INSS. Vale conferir.'),
-        ('Quanto custa?', 'Os honorários são combinados por escrito, em contrato, depois de analisar o benefício, conforme as regras da OAB.'),
-        ('Preciso ir ao escritório?', 'Não. O atendimento pode ser {atendimento}.'),
-        ('Quanto tempo demora?', 'Pedidos no INSS costumam levar meses; ações judiciais, mais. Não é possível prometer prazo, mas os atrasados são corrigidos.'),
-        ('Onde corre o processo de quem mora em {cidade}?', 'Na Justiça Federal. Causas de até 60 salários mínimos tramitam no Juizado Especial Federal que atende {cidade}.'),
-    ],
-    'cta_titulo': 'Descubra se o seu benefício foi calculado certo',
-    'cta_texto': 'Mande a carta de concessão pelo WhatsApp e receba a análise.',
-    'ld_desc': 'Revisão de aposentadoria, pensão e benefícios do INSS em {cidade}: tempo especial, atividades concomitantes, inclusão de períodos e prazo de 10 anos.',
-},
 # ---------------------------------------------------------------- AUXÍLIO-ACIDENTE
 'acidente': {
     'prefixo': 'auxilioacidente',
@@ -458,7 +401,7 @@ SERVICOS = {
 
 # 17 LPs: (serviço, cidade)
 LPS = [
-    ('aposentadoria', 'vr'), ('revisao', 'vr'), ('idade', 'vr'),
+    ('aposentadoria', 'vr'), ('idade', 'vr'),
     ('aposentadoria', 'bm'), ('acidente', 'bm'),
     ('aposentadoria', 're'), ('acidente', 're'),
     ('aposentadoria', 'jf'), ('acidente', 'jf'),
