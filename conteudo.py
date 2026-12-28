@@ -169,63 +169,6 @@ SERVICOS = {
     'cta_texto': 'Conte a sua situação pelo WhatsApp e receba orientação sobre o próximo passo.',
     'ld_desc': 'Aposentadoria por idade em {cidade}: carência, vínculos fora do CNIS, tempo rural, aposentadoria híbrida, pedido e recurso no INSS.',
 },
-# ---------------------------------------------------------------- BPC/LOAS
-'bpc': {
-    'prefixo': 'bpcloas',
-    'titulo': 'BPC/LOAS em {cidade} | Benefício de 1 Salário Mínimo | Dr. Ricardo Silva — OAB/MG 87.506',
-    'desc': 'BPC/LOAS em {cidade}: benefício de 1 salário mínimo para idosos a partir de 65 anos e pessoas com deficiência de baixa renda. Pedido negado? Fale pelo WhatsApp.',
-    'keywords': 'BPC LOAS {cidade}, benefício de prestação continuada, LOAS idoso, LOAS deficiente, BPC negado, advogado BPC {cidade}, CadÚnico, renda per capita BPC, perícia BPC, advogado previdenciário {cidade}',
-    'h1': 'BPC/LOAS em {cidade}: <span>o benefício foi negado ou você não sabe se tem direito?</span>',
-    'hero': 'O BPC paga 1 salário mínimo por mês a idosos a partir de 65 anos e a pessoas com deficiência de famílias de baixa renda, mesmo sem nunca ter contribuído para o INSS. É também um dos benefícios mais negados, quase sempre por cálculo de renda ou perícia mal feita. Muitas negativas podem ser revertidas.',
-    'msg': 'Olá, Dr. Ricardo. Preciso de orientação sobre o BPC/LOAS. Moro em {cidade}.',
-    'situacoes': [
-        ('O INSS disse que a renda da família passou do limite', 'O cálculo do INSS muitas vezes inclui quem não deveria entrar na conta ou ignora gastos com remédio e tratamento.'),
-        ('A perícia disse que não há deficiência', 'A avaliação considera a limitação no dia a dia, não só o diagnóstico. Laudos bem feitos mudam o resultado.'),
-        ('O benefício foi cortado na revisão', 'Cortes por suposta renda acima do limite ou por falta de atualização do CadÚnico podem ser contestados.'),
-        ('Criança com autismo, TDAH ou outra condição', 'Crianças com deficiência podem ter direito. A análise leva em conta o impacto da condição na vida da família.'),
-        ('Idoso que nunca contribuiu', 'O BPC não exige contribuição. Basta a idade e a baixa renda familiar.'),
-        ('Família com mais de um benefício', 'O BPC de outro idoso ou deficiente da casa, em regra, não entra no cálculo da renda.'),
-    ],
-    'agitacao_titulo': 'Os erros mais comuns que levam à negativa do BPC',
-    'agitacao': [
-        ('CadÚnico desatualizado ou com erro', 'O INSS cruza os dados do CadÚnico. Uma pessoa a mais ou a menos na casa muda todo o cálculo.'),
-        ('Laudo médico genérico', 'Laudo que só traz o CID, sem descrever as limitações, raramente convence a perícia.'),
-        ('Desistir depois da primeira negativa', 'Muita gente para no indeferimento, quando a Justiça poderia reconhecer o direito com uma perícia mais completa e pagar os atrasados.'),
-    ],
-    'req_titulo': 'Quem tem direito ao BPC/LOAS',
-    'req_sub': 'São dois públicos, com a mesma exigência de baixa renda e de inscrição no CadÚnico.',
-    'req': [
-        ('Idoso', ['65 anos ou mais', 'Não precisa ter contribuído para o INSS', 'Renda familiar por pessoa de até 1/4 do salário mínimo, em regra']),
-        ('Pessoa com deficiência', ['Qualquer idade, inclusive crianças', 'Impedimento de longo prazo (físico, mental, intelectual ou sensorial)', 'Avaliação médica e social pelo INSS']),
-        ('Renda da família', ['Soma das rendas de quem mora na casa, dividida pelo número de pessoas', 'A Justiça admite olhar a situação concreta de miserabilidade, além do número']),
-        ('O que o BPC paga', ['1 salário mínimo por mês', 'Não paga 13º e não deixa pensão por morte', 'Precisa de CadÚnico atualizado']),
-    ],
-    'calc': False,
-    'passos': [
-        ('Você conta a situação pelo WhatsApp', 'Quem mora na casa, a renda de cada um e, se for o caso, o diagnóstico e os tratamentos.'),
-        ('A renda e o CadÚnico são conferidos', 'Verificamos se o cálculo do INSS está correto e quem deve ou não entrar na conta.'),
-        ('Os laudos são orientados', 'Você sabe o que o médico precisa descrever para que a perícia enxergue a limitação real.'),
-        ('Os honorários são combinados em contrato', 'Por escrito, antes de começar, conforme as regras da OAB.'),
-        ('Pedido, recurso ou ação, com acompanhamento', 'No INSS ou na Justiça Federal, com você informado de cada etapa.'),
-    ],
-    'docs': [
-        ('Da pessoa', ['RG e CPF', 'Comprovante de residência', 'Número do CadÚnico (NIS)']),
-        ('Da família', ['RG e CPF de todos da casa', 'Comprovantes de renda de cada um', 'Gastos com remédios e tratamentos']),
-        ('Saúde (deficiência)', ['Laudos com CID e descrição das limitações', 'Exames e receitas', 'Relatórios de escola ou terapia, para crianças']),
-    ],
-    'faq': [
-        ('Quem recebe BPC pode trabalhar?', 'O idoso que passa a ter renda pode perder o benefício se a renda familiar ultrapassar o limite. Para a pessoa com deficiência, existe o auxílio-inclusão, que permite trabalhar com algumas condições. Cada caso precisa ser analisado.'),
-        ('A aposentadoria do meu marido conta na renda?', 'Em regra, um benefício de até 1 salário mínimo recebido por outro idoso ou pessoa com deficiência da casa não entra no cálculo. Benefícios maiores entram.'),
-        ('O BPC foi negado. Vale a pena entrar na Justiça?', 'Muitas negativas são revertidas na Justiça, com nova perícia médica e social. A análise da carta de indeferimento mostra se o caso tem bons fundamentos.'),
-        ('Quanto custa?', 'Os honorários são combinados por escrito, em contrato, depois de entender o caso, conforme as regras da OAB.'),
-        ('Recebo os atrasados se ganhar?', 'Se o direito for reconhecido, os valores podem ser devidos desde a data do pedido no INSS. O montante depende de cada caso.'),
-        ('Preciso ir ao escritório?', 'Não. O atendimento pode ser {atendimento}.'),
-        ('Onde corre o processo de quem mora em {cidade}?', 'O pedido começa no INSS ou no CRAS (para o CadÚnico). Na Justiça, a ação corre na Justiça Federal, em regra no Juizado Especial Federal que atende {cidade}.'),
-    ],
-    'cta_titulo': 'Descubra se a negativa do BPC pode ser revertida',
-    'cta_texto': 'Mande a carta do INSS ou conte a situação da família pelo WhatsApp.',
-    'ld_desc': 'BPC/LOAS em {cidade}: benefício assistencial para idosos e pessoas com deficiência de baixa renda, cálculo de renda, perícia, recurso e ação na Justiça Federal.',
-},
 # ---------------------------------------------------------------- REVISÃO DE BENEFÍCIO
 'revisao': {
     'prefixo': 'revisaodebeneficio',
@@ -458,18 +401,18 @@ SERVICOS = {
 'advogado': {
     'prefixo': 'advogadoprevidenciario',
     'titulo': 'Advogado Previdenciário {local} | INSS | Dr. Ricardo Silva — OAB/MG 87.506',
-    'desc': 'Advogado previdenciário {local}: aposentadoria, revisão, BPC/LOAS, auxílio-doença, pensão por morte e planejamento previdenciário. Atendimento online pelo WhatsApp.',
-    'keywords': 'advogado previdenciário {cidade}, advogado previdenciário, advogado INSS {cidade}, advogado aposentadoria {cidade}, planejamento previdenciário, revisão de aposentadoria, BPC LOAS, auxílio-doença negado, pensão por morte',
+    'desc': 'Advogado previdenciário {local}: aposentadoria, revisão, auxílio-doença, auxílio-acidente, pensão por morte e planejamento previdenciário. Atendimento online pelo WhatsApp.',
+    'keywords': 'advogado previdenciário {cidade}, advogado previdenciário, advogado INSS {cidade}, advogado aposentadoria {cidade}, planejamento previdenciário, revisão de aposentadoria, auxílio-doença negado, auxílio-acidente, pensão por morte',
     'h1': 'Advogado previdenciário {local}: <span>aposentadoria, benefícios e revisões do INSS com análise de verdade</span>',
     'hero': 'Cada decisão no INSS mexe com a renda de uma família por décadas. Um pedido feito pela regra errada, um benefício negado sem recurso ou um cálculo que ninguém conferiu podem significar milhares de reais a menos. O trabalho começa pelo seu histórico, não por um formulário padrão.',
     'msg': 'Olá, Dr. Ricardo. Preciso de um advogado previdenciário. Moro {local}.',
     'situacoes': [
         ('Quer se aposentar e não sabe qual regra usar', 'Pontos, idade progressiva, pedágio: o planejamento previdenciário mostra qual regra chega antes e qual paga mais.'),
-        ('O INSS negou o seu pedido', 'Aposentadoria, auxílio, BPC ou pensão: a carta de indeferimento é o ponto de partida para recorrer.'),
+        ('O INSS negou o seu pedido', 'Aposentadoria, auxílio ou pensão: a carta de indeferimento é o ponto de partida para recorrer.'),
         ('Acha que a aposentadoria foi calculada errado', 'Períodos fora do CNIS, tempo especial e salários errados podem ser revistos em até 10 anos.'),
         ('Está afastado e o INSS deu alta', 'A perícia do INSS pode ser contestada, inclusive com nova perícia na Justiça.'),
         ('Perdeu alguém da família', 'A pensão por morte depende da qualidade de segurado de quem faleceu e da prova de dependência.'),
-        ('Tem familiar idoso ou com deficiência de baixa renda', 'O BPC/LOAS paga 1 salário mínimo mesmo sem contribuição ao INSS.'),
+        ('O INSS cortou ou suspendeu o seu benefício', 'Cortes em revisões e pentes-finos podem ser contestados, principalmente quando não respeitam o direito de defesa.'),
     ],
     'agitacao_titulo': 'Por que não vale a pena resolver sozinho no INSS',
     'agitacao': [
@@ -482,7 +425,7 @@ SERVICOS = {
     'req': [
         ('Aposentadorias', ['Planejamento previdenciário', 'Aposentadoria por idade, tempo e pontos', 'Aposentadoria especial', 'Tempo rural e híbrida']),
         ('Benefícios por incapacidade', ['Auxílio-doença negado ou cortado', 'Aposentadoria por incapacidade permanente', 'Auxílio-acidente']),
-        ('Família e assistência', ['Pensão por morte', 'BPC/LOAS para idosos e pessoas com deficiência', 'Salário-maternidade']),
+        ('Família', ['Pensão por morte', 'Salário-maternidade', 'Auxílio-reclusão']),
         ('Revisões', ['Tempo especial não reconhecido', 'Atividades concomitantes', 'Inclusão de vínculos e salários']),
     ],
     'calc': True,
@@ -509,15 +452,15 @@ SERVICOS = {
     ],
     'cta_titulo': 'Conte a sua situação e entenda o melhor caminho',
     'cta_texto': 'A conversa começa pelo WhatsApp, no seu tempo.',
-    'ld_desc': 'Advogado previdenciário {local}: aposentadoria, planejamento, revisão, BPC/LOAS, auxílio-doença, auxílio-acidente e pensão por morte.',
+    'ld_desc': 'Advogado previdenciário {local}: aposentadoria, planejamento, revisão, auxílio-doença, auxílio-acidente e pensão por morte.',
 },
 }
 
 # 17 LPs: (serviço, cidade)
 LPS = [
-    ('aposentadoria', 'vr'), ('bpc', 'vr'), ('revisao', 'vr'), ('idade', 'vr'),
-    ('aposentadoria', 'bm'), ('bpc', 'bm'), ('acidente', 'bm'),
-    ('aposentadoria', 're'), ('bpc', 're'), ('acidente', 're'),
-    ('aposentadoria', 'jf'), ('bpc', 'jf'), ('acidente', 'jf'),
-    ('especial', 'rj'), ('bpc', 'rj'), ('incapacidade', 'rj'), ('advogado', 'rj'),
+    ('aposentadoria', 'vr'), ('revisao', 'vr'), ('idade', 'vr'),
+    ('aposentadoria', 'bm'), ('acidente', 'bm'),
+    ('aposentadoria', 're'), ('acidente', 're'),
+    ('aposentadoria', 'jf'), ('acidente', 'jf'),
+    ('especial', 'rj'), ('incapacidade', 'rj'), ('advogado', 'rj'),
 ]

@@ -13,10 +13,6 @@
       "custom_domain": true
     },
     {
-      "pattern": "bpcloasemvoltaredonda.ricardosilvaadvocacia.com.br",
-      "custom_domain": true
-    },
-    {
       "pattern": "revisaodebeneficioemvoltaredonda.ricardosilvaadvocacia.com.br",
       "custom_domain": true
     },
@@ -29,19 +25,11 @@
       "custom_domain": true
     },
     {
-      "pattern": "bpcloasembarramansa.ricardosilvaadvocacia.com.br",
-      "custom_domain": true
-    },
-    {
       "pattern": "auxilioacidenteembarramansa.ricardosilvaadvocacia.com.br",
       "custom_domain": true
     },
     {
       "pattern": "aposentadoriaemresende.ricardosilvaadvocacia.com.br",
-      "custom_domain": true
-    },
-    {
-      "pattern": "bpcloasemresende.ricardosilvaadvocacia.com.br",
       "custom_domain": true
     },
     {
@@ -53,19 +41,11 @@
       "custom_domain": true
     },
     {
-      "pattern": "bpcloasemjuizdefora.ricardosilvaadvocacia.com.br",
-      "custom_domain": true
-    },
-    {
       "pattern": "auxilioacidenteemjuizdefora.ricardosilvaadvocacia.com.br",
       "custom_domain": true
     },
     {
       "pattern": "aposentadoriaespecialnoriodejaneiro.ricardosilvaadvocacia.com.br",
-      "custom_domain": true
-    },
-    {
-      "pattern": "bpcloasnoriodejaneiro.ricardosilvaadvocacia.com.br",
       "custom_domain": true
     },
     {
