@@ -50,7 +50,7 @@ CIDADES = {
 }
 
 BIO = ('Advogado há mais de 25 anos, com atuação contenciosa e consultiva nas áreas cível, de família, sucessões, '
-       'trabalhista e empresarial, e agora com núcleo dedicado ao Direito Previdenciário. Especialista em Direito '
+       'trabalhista, empresarial e previdenciária. Especialista em Direito '
        'Empresarial e Econômico pela UFJF. Ex-vice-presidente da Comissão de Direito Empresarial da OAB Juiz de Fora. '
        'OAB/MG 87.506.')
 
@@ -288,14 +288,14 @@ SERVICOS = {
     'prefixo': 'aposentadoriaespecial',
     'titulo': 'Aposentadoria Especial {local} | Insalubridade e INSS | Dr. Ricardo Silva — OAB/MG 87.506',
     'desc': 'Aposentadoria especial {local}: tempo especial por ruído, calor, químicos ou agentes biológicos, PPP e regras de 2026. Simule e fale pelo WhatsApp.',
-    'keywords': 'aposentadoria especial {cidade}, aposentadoria especial, tempo especial INSS, PPP INSS, aposentadoria insalubridade, aposentadoria especial enfermagem, aposentadoria especial vigilante, conversão de tempo especial, advogado previdenciário {cidade}',
+    'keywords': 'aposentadoria especial {cidade}, aposentadoria especial, tempo especial INSS, PPP INSS, aposentadoria insalubridade, aposentadoria especial enfermagem, aposentadoria especial metalúrgico, conversão de tempo especial, advogado previdenciário {cidade}',
     'h1': 'Aposentadoria especial {local}: <span>trabalhou exposto a agentes nocivos? Seu tempo pode valer mais</span>',
-    'hero': 'Quem trabalhou com ruído alto, calor, produtos químicos, eletricidade ou em hospitais pode ter tempo especial, que reduz o tempo exigido para se aposentar ou aumenta o valor do benefício. O INSS nega boa parte desses pedidos por falha no PPP. Saber o que provar e como provar é o que decide o resultado.',
+    'hero': 'Quem trabalhou com ruído alto, calor, produtos químicos ou em hospitais pode ter tempo especial, que reduz o tempo exigido para se aposentar ou aumenta o valor do benefício. O INSS nega boa parte desses pedidos por falha no PPP. Saber o que provar e como provar é o que decide o resultado.',
     'msg': 'Olá, Dr. Ricardo. Quero saber se tenho direito à aposentadoria especial. Moro {local}.',
     'situacoes': [
         ('Trabalha ou trabalhou em hospital ou clínica', 'Enfermeiros, técnicos, auxiliares e outros profissionais da saúde expostos a agentes biológicos podem ter tempo especial.'),
         ('Indústria, metalurgia, petróleo ou construção', 'Ruído acima do limite, calor e produtos químicos são as causas mais comuns de tempo especial reconhecido.'),
-        ('Vigilante ou eletricista', 'Atividades com periculosidade têm discussão própria nos tribunais e merecem análise específica.'),
+        ('Soldador, caldeireiro ou operador de máquinas', 'Fumos metálicos, ruído e calor podem caracterizar tempo especial quando comprovados no PPP e no laudo técnico.'),
         ('A empresa não entregou o PPP ou fechou', 'Há caminhos para suprir a falta do documento, inclusive com prova emprestada e perícia judicial.'),
         ('O PPP diz que o EPI era eficaz', 'Para ruído, por exemplo, o EPI não afasta o tempo especial. Cada agente tem regra própria.'),
         ('O INSS converteu só uma parte do tempo', 'É frequente o INSS reconhecer alguns períodos e negar outros com a mesma exposição.'),
@@ -324,7 +324,7 @@ SERVICOS = {
     ],
     'docs': [
         ('Seus documentos', ['RG e CPF', 'Extrato do CNIS', 'Carteiras de trabalho']),
-        ('Da exposição', ['PPP de cada empresa', 'LTCAT, se tiver acesso', 'Contracheques com adicional de insalubridade ou periculosidade']),
+        ('Da exposição', ['PPP de cada empresa', 'LTCAT, se tiver acesso', 'Contracheques com adicional de insalubridade']),
         ('Se houver', ['Carta de indeferimento', 'Ação trabalhista sobre insalubridade', 'Registro profissional (ex.: Coren)']),
     ],
     'faq': [
