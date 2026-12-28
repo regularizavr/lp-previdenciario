@@ -51,6 +51,38 @@
     {
       "pattern": "advogadoprevidenciarionoriodejaneiro.ricardosilvaadvocacia.com.br",
       "custom_domain": true
+    },
+    {
+      "pattern": "impostoderendagramvoltaredonda.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "impostoderendagrambarramansa.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "impostoderendagramresende.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "impostoderendagramniteroi.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "impostoderendagramsaogoncalo.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "impostoderendagramduquedecaxias.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "impostoderendagramnovaiguacu.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "impostoderendagramriodejaneiro.ricardosilvaadvocacia.com.br",
+      "custom_domain": true
     }
   ]
 }

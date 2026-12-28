@@ -4,6 +4,7 @@ import html, json, re, shutil, urllib.parse
 from datetime import date
 from pathlib import Path
 from conteudo import CIDADES, SERVICOS, LPS, BIO
+import gram
 
 RAIZ = Path(__file__).parent
 PUB = RAIZ / 'public'
@@ -215,6 +216,10 @@ def main():
     hosts = []
     for serv, cid in LPS:
         host, palavras = render(serv, cid)
+        hosts.append(host)
+        print(f'{palavras:5d} palavras  {host}')
+    for slug in gram.C:
+        host, palavras = gram.render(slug, PUB, HOJE, MEDICAO, WA_SVG)
         hosts.append(host)
         print(f'{palavras:5d} palavras  {host}')
     (PUB / '_headers').write_text((MODELO / '_headers').read_text().replace('/llms.txt', '/*/llms.txt').replace('/robots.txt', '/*/robots.txt'), encoding='utf-8')
