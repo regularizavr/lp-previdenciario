@@ -3,14 +3,14 @@
 import html, json, re, shutil, urllib.parse
 from datetime import date
 from pathlib import Path
-from conteudo import CIDADES, SERVICOS, LPS, BIO
-import gram
+from conteudo import CIDADES, SERVICOS, LPS
 
 RAIZ = Path(__file__).parent
 PUB = RAIZ / 'public'
 MODELO = RAIZ / 'modelo'
 HOJE = date.today().isoformat()
 DOMINIO = 'ricardosilvaadvocacia.com.br'
+REDIRECIONADAS = ['voltaredonda', 'barramansa', 'resende', 'niteroi', 'saogoncalo', 'duquedecaxias', 'novaiguacu', 'riodejaneiro']
 
 WA_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1Z"/></svg>'
 
@@ -127,21 +127,12 @@ def render(serv_id, cid_id):
 </div></section>
 
 <section><div class="wrap">
-  <h2>Com quem você vai conversar</h2>
-  <div class="bio">
-    <div class="card"><h3>Dr. Ricardo José de Souza e Silva</h3><p>{esc(BIO)}</p></div>
-    <div class="card"><h3>Por que isso faz diferença</h3><ul><li>Seu caso é analisado pelo advogado, não por um robô ou atendente</li><li>Você recebe a resposta em português claro, inclusive quando a resposta é não</li><li>Honorários por escrito, em contrato, antes de qualquer passo</li><li>Notícias a cada movimentação do pedido ou do processo</li></ul></div>
-    <div class="card"><h3>Atendimento {esc(c['local']) if c['local'].startswith('no ') else 'em ' + esc(c['cidade'])}</h3><p>O atendimento é {esc(c['atendimento'])}. Você não precisa ter todos os documentos em mãos para a primeira conversa.</p></div>
-  </div>
-</div></section>
-
-<section class="alt"><div class="wrap">
   <h2>Documentos que ajudam na análise</h2>
   <p class="sub">A lista exata depende do seu caso. Comece com o que tiver.</p>
   <div class="grid">{docs}</div>
 </div></section>
 
-<section><div class="wrap">
+<section class="alt"><div class="wrap">
   <h2>Dúvidas frequentes</h2>
   {faqh}
 </div></section>
@@ -218,10 +209,8 @@ def main():
         host, palavras = render(serv, cid)
         hosts.append(host)
         print(f'{palavras:5d} palavras  {host}')
-    for slug in gram.C:
-        host, palavras = gram.render(slug, PUB, HOJE, MEDICAO, WA_SVG)
-        hosts.append(host)
-        print(f'{palavras:5d} palavras  {host}')
+    # LPs da GRAM retiradas em 28/12/2026: o Worker redireciona os 8 endereços para a página única do site.
+    hosts += [f'impostoderendagram{c}.{DOMINIO}' for c in REDIRECIONADAS]
     (PUB / '_headers').write_text((MODELO / '_headers').read_text().replace('/llms.txt', '/*/llms.txt').replace('/robots.txt', '/*/robots.txt'), encoding='utf-8')
     wr = {
         'name': 'lp-previdenciario',

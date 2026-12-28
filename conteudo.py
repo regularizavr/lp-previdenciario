@@ -49,11 +49,6 @@ CIDADES = {
     },
 }
 
-BIO = ('Advogado há mais de 25 anos, com atuação contenciosa e consultiva nas áreas cível, de família, sucessões, '
-       'trabalhista, empresarial e previdenciária. Especialista em Direito '
-       'Empresarial e Econômico pela UFJF. Ex-vice-presidente da Comissão de Direito Empresarial da OAB Juiz de Fora. '
-       'OAB/MG 87.506.')
-
 SERVICOS = {
 # ---------------------------------------------------------------- APOSENTADORIA INSS
 'aposentadoria': {

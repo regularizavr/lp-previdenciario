@@ -6,6 +6,9 @@ const SEG = {
   'X-Frame-Options': 'SAMEORIGIN',
 };
 
+// As LPs da GRAM viraram uma página só no site.
+const GRAM = 'https://www.ricardosilvaadvocacia.com.br/direito-tributario/isencao-imposto-de-renda-gram-policial-bombeiro-militar-rj';
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -13,6 +16,7 @@ export default {
     if (!/^[a-z0-9-]+\.ricardosilvaadvocacia\.com\.br$/.test(host) || url.pathname.includes('..')) {
       return new Response('Not found', { status: 404 });
     }
+    if (host.startsWith('impostoderendagram')) return Response.redirect(GRAM, 301);
     const interno = new URL(`/${host}${url.pathname}`, url.origin);
     const resp = await env.ASSETS.fetch(new Request(interno, req));
     if (resp.status === 404) return new Response('Página não encontrada', { status: 404, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
